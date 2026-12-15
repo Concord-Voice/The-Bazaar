@@ -1,3 +1,9 @@
+## This repository
+
+- **What it is:** The future community marketplace for Concord Voice add-ons (themes, sound packs, bots). It holds docs only for now.
+- **Visibility:** Public. Never name internal hosts, private repositories or their contents, or another comms product, in code, docs, commits, PR text or review comments.
+- CI runs only the SonarCloud workflow.
+
 <!-- concord-tooling:begin -->
 ## Concord tooling
 
