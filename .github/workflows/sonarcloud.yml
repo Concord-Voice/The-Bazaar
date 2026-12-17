@@ -126,7 +126,7 @@ jobs:
                 echo "::error::Protected SonarCloud run ID did not match the dispatch receipt."
                 exit 1
               fi
-              gh run watch "$child" --exit-status --interval 20
+              gh run watch "$child" --exit-status --interval 5
               exit
             fi
             if [[ "$registered" != *"HTTP 404"* ]] || (( registration_attempt == 10 )); then
@@ -140,6 +140,7 @@ jobs:
     name: Reject non-main dispatch
     if: github.event_name == 'workflow_dispatch' && github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 1
     permissions: {}
     steps:
       - name: Reject non-main protected dispatch
